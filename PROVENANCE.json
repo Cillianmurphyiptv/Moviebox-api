@@ -1,0 +1,39 @@
+{
+  "repository": "https://github.com/mesamirh/MovieBox-Tui",
+  "commit": "b93f4fc25f1beff202f46aa26c5f7900a4cac756",
+  "files": {
+    "src/providers/models.rs": {
+      "upstream_sha256": "501d0fde0e3fb47cb4d43caf3741804f985c13518a0831dc9f2a0f15cab1985d",
+      "adapted_sha256": "947fa297897f5ffcf753ad3f659fb70b228c93193e2bf3a873ed26ec2963ed06"
+    },
+    "src/providers/moviebox/mod.rs": {
+      "upstream_sha256": "98440a5c7a0c505f8cfdf3916b5064c23c78a54df4a92e3858959abeb2aa5dcf",
+      "adapted_sha256": "98440a5c7a0c505f8cfdf3916b5064c23c78a54df4a92e3858959abeb2aa5dcf"
+    },
+    "src/providers/moviebox/client.rs": {
+      "upstream_sha256": "50855bb0cb8046354d83a12433ce3750b19f3778a1a30f9ff04d5c46fea658dd",
+      "adapted_sha256": "50855bb0cb8046354d83a12433ce3750b19f3778a1a30f9ff04d5c46fea658dd"
+    },
+    "src/providers/moviebox/crypto.rs": {
+      "upstream_sha256": "3eee8642eeba16e29a2f17dddec9fe36d5912a60770b0426d02db1c4dd0c0d38",
+      "adapted_sha256": "b7e9c407508a2a1d2fce97d594f780a7fc1a269d250762aa49ca5f85ae9786b6"
+    },
+    "src/providers/moviebox/session.rs": {
+      "upstream_sha256": "572b30cfea70df4ca5505e9d9fd0211c7d233837acc79614d6ffea274905f718",
+      "adapted_sha256": "572b30cfea70df4ca5505e9d9fd0211c7d233837acc79614d6ffea274905f718"
+    },
+    "src/providers/moviebox/adapt.rs": {
+      "upstream_sha256": "67cf8ce0e095ba992a6f3c2746db3270a0856d47e11768f791e69b749586ee5c",
+      "adapted_sha256": "0fe0466eea90b56b965511669917f40f2d3b4a5b0c40249811d36bb2aaf9c206"
+    },
+    "src/providers/moviebox/title.rs": {
+      "upstream_sha256": "526d8d6bca6a642bb05b79209498426bc0389724f253666fb23664e6ce4cab98",
+      "adapted_sha256": "526d8d6bca6a642bb05b79209498426bc0389724f253666fb23664e6ce4cab98"
+    }
+  },
+  "changes": [
+    "Removed terminal-only SearchResult conversion and homepage metrics adapter.",
+    "Removed the forged X-Forwarded-For header.",
+    "Added minimal HTTP server support modules instead of compiling the TUI."
+  ]
+}

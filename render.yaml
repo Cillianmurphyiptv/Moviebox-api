@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: moviebox-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: MOVIEBOX_API_KEY
+        generateValue: true
